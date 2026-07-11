@@ -1,0 +1,335 @@
+
+/* =========================================================
+   Project Sakura v3.1
+   Component 01.2 — theme.css
+   Global design tokens, typography, colors, and base styling
+   ========================================================= */
+
+:root {
+  color-scheme: dark;
+
+  /* Core palette */
+  --color-bg: #0b1220;
+  --color-bg-elevated: #111827;
+  --color-surface: #182235;
+  --color-surface-2: #22314a;
+  --color-surface-soft: rgba(255, 255, 255, 0.045);
+
+  --color-text: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+  --color-text-faint: #64748b;
+
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+
+  --color-primary: #4da3ff;
+  --color-primary-strong: #2563eb;
+  --color-primary-soft: rgba(77, 163, 255, 0.14);
+
+  --color-success: #34d399;
+  --color-success-soft: rgba(52, 211, 153, 0.14);
+
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.14);
+
+  --color-danger: #fb7185;
+  --color-danger-soft: rgba(251, 113, 133, 0.14);
+
+  --color-couple: #fb7185;
+  --color-couple-2: #f472b6;
+  --color-couple-soft: rgba(251, 113, 133, 0.12);
+
+  --color-sakura: #f9a8d4;
+  --color-sakura-soft: rgba(249, 168, 212, 0.12);
+
+  /* Gradients */
+  --gradient-app: linear-gradient(180deg, #0b1220 0%, #10192b 100%);
+  --gradient-header: linear-gradient(135deg, #111827 0%, #1f2f4d 55%, #243b66 100%);
+  --gradient-primary: linear-gradient(135deg, #2563eb 0%, #4da3ff 100%);
+  --gradient-couple: linear-gradient(135deg, rgba(251, 113, 133, 0.26), rgba(244, 114, 182, 0.12));
+  --gradient-sakura: linear-gradient(135deg, rgba(249, 168, 212, 0.2), rgba(77, 163, 255, 0.08));
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2.15rem;
+
+  --line-height-tight: 1.18;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.68;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 800;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radius */
+  --radius-sm: 0.65rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.2rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.32);
+
+  /* Motion */
+  --duration-fast: 140ms;
+  --duration-normal: 240ms;
+  --duration-slow: 420ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layout */
+  --app-max-width: 430px;
+  --header-height: 118px;
+  --bottom-nav-height: 76px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Optional light mode foundation for later use */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-bg: #f4f7fb;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef3f8;
+  --color-surface-soft: rgba(15, 23, 42, 0.04);
+
+  --color-text: #172033;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748b;
+  --color-text-faint: #94a3b8;
+
+  --color-border: rgba(15, 23, 42, 0.08);
+  --color-border-strong: rgba(15, 23, 42, 0.14);
+
+  --gradient-app: linear-gradient(180deg, #f8fafc 0%, #edf3f8 100%);
+  --gradient-header: linear-gradient(135deg, #ffffff 0%, #eef5ff 100%);
+  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 18px 50px rgba(15, 23, 42, 0.16);
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--color-bg);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: var(--gradient-app);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  font-weight: var(--font-weight-regular);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition:
+    color var(--duration-fast) var(--ease-standard),
+    opacity var(--duration-fast) var(--ease-standard);
+}
+
+a:hover {
+  color: #86bfff;
+}
+
+a:active {
+  opacity: 0.72;
+}
+
+::selection {
+  background: var(--color-primary-soft);
+  color: var(--color-text);
+}
+
+/* Typography helpers */
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-heavy);
+}
+
+h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+}
+
+h3 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+}
+
+h4 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+p {
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+}
+
+small,
+.muted {
+  color: var(--color-text-muted);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.display-title {
+  margin-bottom: var(--space-2);
+  font-size: clamp(1.85rem, 8vw, 2.45rem);
+  font-weight: var(--font-weight-heavy);
+  letter-spacing: -0.04em;
+}
+
+.section-title {
+  margin-bottom: var(--space-3);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+}
+
+.caption {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Utility colors */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+.text-warning {
+  color: var(--color-warning);
+}
+
+.text-danger {
+  color: var(--color-danger);
+}
+
+.text-couple {
+  color: var(--color-couple);
+}
+
+/* Surface utilities */
+.surface {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.surface-elevated {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.glass {
+  background: rgba(24, 34, 53, 0.78);
+  border: 1px solid var(--color-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Focus accessibility */
+:focus-visible {
+  outline: 3px solid rgba(77, 163, 255, 0.55);
+  outline-offset: 3px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

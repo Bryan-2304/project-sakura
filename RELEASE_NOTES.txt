@@ -1,0 +1,19 @@
+PROJECT SAKURA v3.1 — RELEASE NOTES
+===================================
+
+Included:
+- Complete Mission 01 single-page experience
+- Mobile-first dark UI
+- Journey overview and mini maps
+- Official and community resource buttons
+- Interactive checklists
+- Saved notes and ratings
+- Local photo upload previews
+- Progress and navigation flow
+- PWA manifest, icons and service worker
+- Offline app-shell caching
+- QA report and reusable component source files
+
+Known limitation:
+- External links such as Maps, Rednote and official websites still require internet.
+- Browser localStorage capacity may limit the number of large photos.

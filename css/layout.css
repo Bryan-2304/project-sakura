@@ -1,0 +1,128 @@
+/* =========================================================
+   Project Sakura v3.1
+   Component 01.3 — layout.css
+   ========================================================= */
+
+.app-header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  padding:1.25rem 1.25rem 1rem;
+  background:var(--gradient-header);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--color-border);
+  box-shadow:var(--shadow-md);
+}
+
+.app-header .title h1{margin:0;font-size:1.8rem}
+.app-header .title p{
+  margin:.35rem 0 1rem;
+  color:var(--color-text-secondary);
+}
+
+.progress-strip{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:.35rem;
+  padding:.7rem .8rem;
+  border-radius:999px;
+  background:rgba(255,255,255,.05);
+  border:1px solid var(--color-border);
+}
+
+.progress-strip span{
+  font-size:1.1rem;
+  transition:transform .25s ease;
+}
+
+.progress-strip span:hover{
+  transform:scale(1.15);
+}
+
+body{
+  display:flex;
+  justify-content:center;
+}
+
+.content{
+  width:100%;
+  max-width:var(--app-max-width);
+  padding:1rem;
+  padding-bottom:calc(var(--bottom-nav-height) + 2rem);
+}
+
+.content section{
+  margin-bottom:1rem;
+}
+
+.section-card{
+  background:var(--color-surface);
+  border:1px solid var(--color-border);
+  border-radius:var(--radius-xl);
+  padding:1.2rem;
+  box-shadow:var(--shadow-sm);
+}
+
+.hero-card{
+  background:var(--gradient-primary);
+  border-radius:var(--radius-xl);
+  padding:1.4rem;
+  color:white;
+  box-shadow:var(--shadow-lg);
+}
+
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:.9rem;
+}
+
+.stack{
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+
+.bottom-nav{
+  position:fixed;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:0;
+  width:100%;
+  max-width:var(--app-max-width);
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  padding:.7rem .5rem calc(.7rem + var(--safe-bottom));
+  background:rgba(17,24,39,.92);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-top:1px solid var(--color-border);
+}
+
+.bottom-nav button{
+  background:none;
+  border:none;
+  color:var(--color-text-secondary);
+  font-size:.78rem;
+  padding:.45rem 0;
+  border-radius:var(--radius-md);
+  cursor:pointer;
+  transition:all .2s ease;
+}
+
+.bottom-nav button:hover,
+.bottom-nav button.active{
+  color:var(--color-primary);
+  background:var(--color-primary-soft);
+}
+
+@media (min-width:768px){
+  .content{
+    max-width:760px;
+  }
+  .bottom-nav{
+    max-width:760px;
+  }
+}

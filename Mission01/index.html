@@ -1,0 +1,2776 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Project Sakura">
+  <meta name="description" content="Project Sakura Mission 01 — Narita Airport to Shinjuku and your first night in Tokyo.">
+
+  <title>Project Sakura — Mission 01</title>
+
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icons/icon-192.png">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/cards.css">
+
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/progress.js"></script>
+  <script defer src="../js/navigation-flow-patch.js"></script>
+  <script defer src="../js/pwa.js"></script>
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="app-header glass">
+      <div class="title">
+        <div class="eyebrow">🇯🇵 Tokyo 2026</div>
+        <h1>🌸 Project Sakura</h1>
+        <p>Mission 01 — “We Made It.”</p>
+      </div>
+
+      <div class="progress-strip" aria-label="Mission progress">
+        <span title="Arrival">🛬</span>
+        <span title="Immigration">🛂</span>
+        <span title="Luggage">🧳</span>
+        <span title="Transport">🚆</span>
+        <span title="Shinjuku">🚉</span>
+        <span title="Hotel">🏨</span>
+        <span title="Dinner">🍜</span>
+        <span title="Night Walk">🌙</span>
+      </div>
+    </header>
+
+    <main class="content" id="main-content">
+<section id="hero" class="card mission-card stack" data-step-label="Welcome">
+  <div class="eyebrow">🌸 Project Sakura</div>
+
+  <div class="card-header">
+    <div>
+      <h2 class="display-title">Mission 01</h2>
+      <p class="card-subtitle">"We Made It."</p>
+    </div>
+
+    <div class="card-icon">🇯🇵</div>
+  </div>
+
+  <p>
+    Welcome to Tokyo! Tonight's objective is simple:
+    arrive safely, check in, enjoy your first bowl of ramen,
+    and soak in your first night in Japan.
+  </p>
+
+  <div class="mission-meta">
+      <div class="meta-tile">
+          <span class="meta-label">Arrival</span>
+          <span class="meta-value">20:40</span>
+      </div>
+
+      <div class="meta-tile">
+          <span class="meta-label">Destination</span>
+          <span class="meta-value">Shinjuku</span>
+      </div>
+
+      <div class="meta-tile">
+          <span class="meta-label">Current Step</span>
+          <span class="meta-value" data-current-step-label>Airport Arrival</span>
+      </div>
+
+      <div class="meta-tile">
+          <span class="meta-label">Next Step</span>
+          <span class="meta-value" data-next-step-label>Immigration</span>
+      </div>
+  </div>
+
+  <div class="progress-card card">
+      <div class="card-header">
+          <div>
+              <h3 class="card-title">Today's Progress</h3>
+              <p class="card-subtitle">
+                  <span data-progress-count>0 / 0</span> tasks completed
+              </p>
+          </div>
+
+          <span class="badge badge-success" data-progress-percent>0%</span>
+      </div>
+
+      <div class="progress-bar">
+          <div class="progress-fill"></div>
+      </div>
+  </div>
+
+  <div class="btn-row">
+      <button class="btn btn-block" data-scroll-to="journey-overview">
+          ▶ Start Mission
+      </button>
+
+      <button class="btn btn-secondary" data-scroll-to="resources">
+          📚 Resources
+      </button>
+  </div>
+
+  <div class="tokyo-moment card">
+      <div class="eyebrow">🌸 Tokyo Moment</div>
+      <blockquote>
+          "Tonight isn't about rushing.<br>
+          It's about arriving."
+      </blockquote>
+  </div>
+
+  <div class="couple-card card">
+      <div class="card-header">
+          <div>
+              <h3 class="card-title">❤️ Couple Mission</h3>
+              <p class="card-subtitle">
+                  Take one arrival selfie before leaving the airport.
+              </p>
+          </div>
+
+          <div class="card-icon">📸</div>
+      </div>
+
+      <label class="check-item required" data-required="true">
+          <span class="check-box"></span>
+          <span class="check-label">Take our first Japan selfie 📷</span>
+          <span class="check-status">Optional Memory</span>
+      </label>
+  </div>
+</section>
+
+<section id="journey-overview" class="card route-card stack" data-step-label="Journey Overview">
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🗺️ Mission Route</div>
+      <h2 class="card-title">Narita → Shinjuku</h2>
+      <p class="card-subtitle">Your full arrival route at a glance.</p>
+    </div>
+
+    <div class="card-icon">🧭</div>
+  </div>
+
+  <div class="route-list" aria-label="Mission 01 journey route">
+    <div class="route-step is-current" data-journey-step>
+      <div class="route-node">🛬</div>
+      <div class="route-label">
+        <span class="route-title">Narita Airport Terminal 2</span>
+        <span class="route-note">Arrival at 20:40</span>
+      </div>
+      <span class="route-duration">Start</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🛂</div>
+      <div class="route-label">
+        <span class="route-title">Immigration</span>
+        <span class="route-note">Passport + Visit Japan Web QR</span>
+      </div>
+      <span class="route-duration">20–60 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🧳</div>
+      <div class="route-label">
+        <span class="route-title">Collect Luggage</span>
+        <span class="route-note">Check the carousel for your flight</span>
+      </div>
+      <span class="route-duration">10–30 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚌</div>
+      <div class="route-label">
+        <span class="route-title">Choose Transport</span>
+        <span class="route-note">Bus if convenient, otherwise Skyliner</span>
+      </div>
+      <span class="route-duration">Decision</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚆</div>
+      <div class="route-label">
+        <span class="route-title">Skyliner to Nippori</span>
+        <span class="route-note">Use this route if the bus timing is poor</span>
+      </div>
+      <span class="route-duration">~36 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚉</div>
+      <div class="route-label">
+        <span class="route-title">Nippori Transfer</span>
+        <span class="route-note">JR Yamanote Line toward Shinjuku</span>
+      </div>
+      <span class="route-duration">6–10 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🌃</div>
+      <div class="route-label">
+        <span class="route-title">Shinjuku Arrival</span>
+        <span class="route-note">Exit toward Kabukichō</span>
+      </div>
+      <span class="route-duration">~22 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🏨</div>
+      <div class="route-label">
+        <span class="route-title">APA Hotel Shinjuku-Kabukicho Tower</span>
+        <span class="route-note">Base Camp for 6 nights</span>
+      </div>
+      <span class="route-duration">🚶 8–10 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🍜</div>
+      <div class="route-label">
+        <span class="route-title">Dinner Mission</span>
+        <span class="route-note">Ichiran or a convenience-store fallback</span>
+      </div>
+      <span class="route-duration">Optional</span>
+    </div>
+  </div>
+
+  <div class="route-choice" aria-label="Airport transport decision">
+    <article class="route-option recommended">
+      <span class="badge badge-success">Recommended if available soon</span>
+      <h3>🚌 Airport Bus</h3>
+      <p>No transfer and easier with luggage.</p>
+      <a
+        class="btn btn-success btn-block"
+        href="https://www.airport-bus-alliance.com/limousinebus/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Check Bus
+      </a>
+    </article>
+
+    <div class="route-choice-divider">or</div>
+
+    <article class="route-option">
+      <span class="badge">Reliable rail backup</span>
+      <h3>🚆 Skyliner</h3>
+      <p>Fast route through Nippori to Shinjuku.</p>
+      <a
+        class="btn btn-secondary btn-block"
+        href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open Skyliner
+      </a>
+    </article>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Route Screenshot</h3>
+        <p class="card-subtitle">Add your own airport or station reference later.</p>
+      </div>
+      <span class="badge">Guide Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🖼️</span>
+        <span class="photo-upload-title">Add Route Screenshot</span>
+        <span class="photo-upload-caption">Airport map, station sign, or transfer screenshot</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded route screenshot">
+      <div class="photo-actions">
+        <span class="photo-chip">📍 Mission 01</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <a
+      class="btn btn-secondary"
+      href="https://www.google.com/maps/dir/?api=1&origin=Narita+Airport+Terminal+2&destination=APA+Hotel+Shinjuku-Kabukicho+Tower&travelmode=transit"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🗺️ Google Maps
+    </a>
+
+    <a
+      class="btn btn-secondary"
+      href="https://maps.apple.com/?saddr=Narita+Airport+Terminal+2&daddr=APA+Hotel+Shinjuku-Kabukicho+Tower&dirflg=r"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🍎 Apple Maps
+    </a>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Airport Arrival →
+    </button>
+  </div>
+</section>
+
+<section id="airport-arrival" class="card stack" data-step-label="Airport Arrival">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">✈️ Arrival</div>
+      <h2 class="card-title">Welcome to Narita Airport</h2>
+      <p class="card-subtitle">Complete these steps before leaving the arrivals hall.</p>
+    </div>
+    <div class="card-icon">🛬</div>
+  </div>
+
+  <div class="mission-meta">
+    <div class="meta-tile">
+      <span class="meta-label">Estimated Time</span>
+      <span class="meta-value">20–40 min</span>
+    </div>
+
+    <div class="meta-tile">
+      <span class="meta-label">Goal</span>
+      <span class="meta-value">Reach Immigration</span>
+    </div>
+  </div>
+
+  <div class="checklist">
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Follow "Arrivals / Immigration" signs</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Prepare passport</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Prepare Visit Japan Web QR Code</span>
+      <span class="check-status">Recommended</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Take one airport arrival photo 📸</span>
+      <span class="check-status">Memory</span>
+    </label>
+
+  </div>
+
+  <div class="card screenshot-card">
+      <div class="card-header">
+          <div>
+              <h3 class="card-title">📷 Airport Reference</h3>
+              <p class="card-subtitle">Replace this placeholder with your own arrival screenshots later.</p>
+          </div>
+      </div>
+
+      <div class="screenshot-placeholder">
+          <div>
+              ✈️
+              <strong>Airport Arrival Screenshot</strong>
+              <span>Arrival Hall • Immigration Sign • Airport Directory</span>
+          </div>
+      </div>
+  </div>
+
+  <div class="card">
+      <div class="card-header">
+          <div>
+              <h3 class="card-title">💡 Quick Tips</h3>
+          </div>
+      </div>
+
+      <ul>
+          <li>Don't stop in the middle of the arrival corridor.</li>
+          <li>Keep passport and QR code in your hand.</li>
+          <li>Follow the crowd unless airport staff instruct otherwise.</li>
+          <li>Free airport Wi-Fi is available if needed.</li>
+      </ul>
+  </div>
+
+  <div class="memory-card card">
+
+      <div class="card-header">
+          <div>
+              <h3 class="card-title">📝 Arrival Notes</h3>
+              <p class="card-subtitle">Record anything useful for future trips.</p>
+          </div>
+      </div>
+
+      <textarea
+          class="note-field"
+          placeholder="Queue time, useful tips, or first impression..."
+          data-save
+      ></textarea>
+
+      <div class="rating">
+          <button>⭐</button>
+          <button>⭐</button>
+          <button>⭐</button>
+          <button>⭐</button>
+          <button>⭐</button>
+      </div>
+
+  </div>
+
+  <div class="btn-row">
+      <button class="btn btn-secondary" data-previous-step>
+          ← Journey Overview
+      </button>
+
+      <button class="btn" data-next-step>
+          Continue to Immigration →
+      </button>
+  </div>
+
+</section>
+
+<section id="immigration" class="card stack" data-step-label="Immigration">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🛂 Border Control</div>
+      <h2 class="card-title">Clear Immigration</h2>
+      <p class="card-subtitle">Keep your documents ready and follow the arrival signs.</p>
+    </div>
+    <div class="card-icon">🇯🇵</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Enter Japan smoothly and continue to baggage claim.</p>
+      </div>
+      <span class="badge badge-success">Step 2</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">📄</div>
+        <div class="route-label">
+          <span class="route-title">Prepare documents</span>
+          <span class="route-note">Passport and Visit Japan Web QR</span>
+        </div>
+        <span class="route-duration">Now</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🛂</div>
+        <div class="route-label">
+          <span class="route-title">Immigration counter</span>
+          <span class="route-note">Follow staff instructions</span>
+        </div>
+        <span class="route-duration">20–60 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🧳</div>
+        <div class="route-label">
+          <span class="route-title">Baggage claim</span>
+          <span class="route-note">Next destination</span>
+        </div>
+        <span class="route-duration">Next</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mission-meta">
+    <div class="meta-tile">
+      <span class="meta-label">Estimated Time</span>
+      <span class="meta-value">20–60 min</span>
+    </div>
+
+    <div class="meta-tile">
+      <span class="meta-label">Next Step</span>
+      <span class="meta-value">Luggage</span>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Passport ready</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Visit Japan Web QR opened</span>
+      <span class="check-status">Recommended</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Earphones removed and phone unlocked</span>
+      <span class="check-status">Helpful</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Cleared immigration</span>
+      <span class="check-status">Required</span>
+    </label>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Immigration Reference</h3>
+        <p class="card-subtitle">Add a reference screenshot later if it helps future you.</p>
+      </div>
+      <span class="badge">Guide Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🛂</span>
+        <span class="photo-upload-title">Add Immigration Screenshot</span>
+        <span class="photo-upload-caption">Queue sign, immigration direction, or arrival hall map</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded immigration reference">
+      <div class="photo-actions">
+        <span class="photo-chip">🛂 Immigration</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">💬 Common Questions</h3>
+        <p class="card-subtitle">Keep answers simple and calm.</p>
+      </div>
+      <div class="card-icon">🙂</div>
+    </div>
+
+    <div class="stack">
+      <div class="surface-elevated card">
+        <strong>Purpose of visit?</strong>
+        <p>Holiday.</p>
+      </div>
+
+      <div class="surface-elevated card">
+        <strong>How long are you staying?</strong>
+        <p>Seven days.</p>
+      </div>
+
+      <div class="surface-elevated card">
+        <strong>Where are you staying?</strong>
+        <p>APA Hotel Shinjuku-Kabukicho Tower.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Sakura Reminder</div>
+    <blockquote>
+      Keep it simple.<br>
+      Passport ready.<br>
+      Smile.<br>
+      You're almost through.
+    </blockquote>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 Immigration Notes</h3>
+        <p class="card-subtitle">Save queue time or anything useful for later.</p>
+      </div>
+    </div>
+
+    <textarea
+      id="immigration-notes"
+      class="note-field"
+      placeholder="Queue time, useful signs, or anything unexpected..."
+      data-save
+    ></textarea>
+
+    <div class="rating" id="immigration-rating" aria-label="Immigration experience rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Airport Arrival
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Luggage →
+    </button>
+  </div>
+
+</section>
+
+<section id="luggage" class="card stack" data-step-label="Luggage Collection">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🧳 Baggage Claim</div>
+      <h2 class="card-title">Collect Your Luggage</h2>
+      <p class="card-subtitle">One last airport task before heading into Tokyo.</p>
+    </div>
+    <div class="card-icon">🎒</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Collect all your bags and make sure nothing is left behind.</p>
+      </div>
+      <span class="badge badge-success">Step 3</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">📺</div>
+        <div class="route-label">
+          <span class="route-title">Check baggage carousel</span>
+          <span class="route-note">Match your flight number</span>
+        </div>
+        <span class="route-duration">1 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🧳</div>
+        <div class="route-label">
+          <span class="route-title">Collect luggage</span>
+          <span class="route-note">Verify baggage tag</span>
+        </div>
+        <span class="route-duration">5–20 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🚪</div>
+        <div class="route-label">
+          <span class="route-title">Proceed to Customs</span>
+          <span class="route-note">Nothing to declare (if applicable)</span>
+        </div>
+        <span class="route-duration">Next</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Found the correct baggage carousel</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Collected all luggage</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Checked luggage for damage</span>
+      <span class="check-status">Recommended</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Confirmed passport & valuables are with me</span>
+      <span class="check-status">Safety</span>
+    </label>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📺 Carousel Reference</h3>
+        <p class="card-subtitle">Save a baggage hall or carousel photo if useful.</p>
+      </div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🧳</span>
+        <span class="photo-upload-title">Upload Baggage Hall Photo</span>
+        <span class="photo-upload-caption">Optional memory or future reference</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Baggage hall preview">
+      <div class="photo-actions">
+        <span class="photo-chip">🧳 Baggage</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">💡 Tips</h3>
+      </div>
+    </div>
+
+    <ul>
+      <li>Double-check the flight number before taking any luggage.</li>
+      <li>If your bag is delayed, report it before leaving the baggage hall.</li>
+      <li>Keep valuables with you, not inside checked luggage.</li>
+      <li>Take a quick photo of your luggage in case you need to identify it later.</li>
+    </ul>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 Baggage Notes</h3>
+        <p class="card-subtitle">Anything worth remembering for your next trip?</p>
+      </div>
+    </div>
+
+    <textarea class="note-field"
+      placeholder="Waiting time, baggage belt number, observations..."
+      data-save></textarea>
+
+    <div class="rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Immigration
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Transport →
+    </button>
+  </div>
+
+</section>
+
+<section id="transport" class="card stack" data-step-label="Bus vs Skyliner">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🚌🚆 Transport Decision</div>
+      <h2 class="card-title">Bus or Skyliner?</h2>
+      <p class="card-subtitle">Choose the easiest option after customs.</p>
+    </div>
+    <div class="card-icon">🧭</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Sakura Recommendation</h3>
+        <p class="card-subtitle">Check the direct airport bus first. Use Skyliner if the timing is not suitable.</p>
+      </div>
+      <span class="badge badge-success">Late Arrival Plan</span>
+    </div>
+
+    <div class="route-choice">
+      <article class="route-option recommended">
+        <span class="badge badge-success">Easiest with luggage</span>
+        <h3>🚌 Airport Limousine Bus</h3>
+        <p>Direct to Shinjuku Tokyu Kabukicho Tower area with no train transfer.</p>
+
+        <div class="stack">
+          <span class="pill">🎒 Best for luggage</span>
+          <span class="pill">🔁 0 transfers</span>
+          <span class="pill">💴 Adult fare: ¥3,600</span>
+        </div>
+
+        <a
+          class="btn btn-success btn-block"
+          href="https://www.airport-bus-alliance.com/limousinebus/result-t.html?airport=%E6%88%90%E7%94%B0%E7%A9%BA%E6%B8%AF&area=%E6%96%B0%E5%AE%BF%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC&frto=1&lang=en"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Check Live Bus Timetable
+        </a>
+      </article>
+
+      <div class="route-choice-divider">or</div>
+
+      <article class="route-option">
+        <span class="badge">Reliable rail backup</span>
+        <h3>🚆 Keisei Skyliner</h3>
+        <p>Ride to Nippori, then transfer to the JR Yamanote Line for Shinjuku.</p>
+
+        <div class="stack">
+          <span class="pill">⚡ Fast airport train</span>
+          <span class="pill">🔁 1 transfer</span>
+          <span class="pill">💴 To Shinjuku: about ¥2,670</span>
+        </div>
+
+        <a
+          class="btn btn-secondary btn-block"
+          href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open Skyliner Official Site
+        </a>
+      </article>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">⚡ 30-Second Decision</h3>
+        <p class="card-subtitle">Use this after leaving customs.</p>
+      </div>
+      <div class="card-icon">⏱️</div>
+    </div>
+
+    <div class="checklist">
+      <label class="check-item">
+        <span class="check-box"></span>
+        <span class="check-label">Check the bus counter or live timetable</span>
+        <span class="check-status">Step 1</span>
+      </label>
+
+      <label class="check-item">
+        <span class="check-box"></span>
+        <span class="check-label">Bus leaves soon and serves Kabukicho Tower → take bus</span>
+        <span class="check-status">Easy route</span>
+      </label>
+
+      <label class="check-item">
+        <span class="check-box"></span>
+        <span class="check-label">Bus timing is poor → follow Keisei / Skyliner signs</span>
+        <span class="check-status">Rail route</span>
+      </label>
+
+      <label class="check-item required" data-required="true">
+        <span class="check-box"></span>
+        <span class="check-label">Transport option selected</span>
+        <span class="check-status">Required</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Transport Reference</h3>
+        <p class="card-subtitle">Add the bus counter, Skyliner machine, or platform screenshot.</p>
+      </div>
+      <span class="badge">Guide Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🎫</span>
+        <span class="photo-upload-title">Add Transport Screenshot</span>
+        <span class="photo-upload-caption">Ticket counter, machine, platform, or airport direction sign</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded transport reference">
+      <div class="photo-actions">
+        <span class="photo-chip">🚌🚆 Transport</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎥 Community Walkthrough</h3>
+        <p class="card-subtitle">Your saved Rednote guide for buying Skyliner tickets and reaching the platform.</p>
+      </div>
+      <div class="card-icon">📱</div>
+    </div>
+
+    <a
+      class="btn btn-block"
+      href="http://xhslink.com/o/3Hfaum2Q0bf"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Open Rednote Skyliner Guide
+    </a>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🗺️ Route Preview</h3>
+      </div>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">🛬</div>
+        <div class="route-label">
+          <span class="route-title">Narita Terminal 2</span>
+          <span class="route-note">Choose bus or Skyliner</span>
+        </div>
+        <span class="route-duration">Now</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🚆</div>
+        <div class="route-label">
+          <span class="route-title">Nippori</span>
+          <span class="route-note">Skyliner route only</span>
+        </div>
+        <span class="route-duration">Transfer</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🚉</div>
+        <div class="route-label">
+          <span class="route-title">Shinjuku</span>
+          <span class="route-note">JR Yamanote Line</span>
+        </div>
+        <span class="route-duration">Next</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">APA Hotel</span>
+          <span class="route-note">Mission destination</span>
+        </div>
+        <span class="route-duration">Finish</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Sakura Reminder</div>
+    <blockquote>
+      The easiest route is the best route tonight.<br>
+      You do not need to choose the fastest one.
+    </blockquote>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 Transport Notes</h3>
+        <p class="card-subtitle">Save your actual departure time, fare, and experience.</p>
+      </div>
+    </div>
+
+    <textarea
+      id="transport-notes"
+      class="note-field"
+      placeholder="Which option did we take? Departure time, fare, queue, useful signs..."
+      data-save
+    ></textarea>
+
+    <div class="rating" id="transport-rating" aria-label="Transport experience rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Luggage Collection
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Nippori →
+    </button>
+  </div>
+
+</section>
+
+<section id="nippori" class="card stack" data-step-label="Nippori Transfer">
+
+<div class="card-header">
+<div>
+<div class="eyebrow">🚉 Transfer Station</div>
+<h2 class="card-title">Nippori Transfer</h2>
+<p class="card-subtitle">The only transfer you'll make before reaching Shinjuku.</p>
+</div>
+<div class="card-icon">🚆</div>
+</div>
+
+<div class="card route-card">
+<div class="card-header">
+<div>
+<h3 class="card-title">🎯 Mission Brief</h3>
+<p class="card-subtitle">Follow the JR Transfer signs, tap through the transfer gate, then board the JR Yamanote Line toward Shinjuku.</p>
+</div>
+<span class="badge badge-success">Easy Transfer</span>
+</div>
+
+<div class="route-list">
+
+<div class="route-step is-current">
+<div class="route-node">🚆</div>
+<div class="route-label">
+<span class="route-title">Arrive on Skyliner</span>
+<span class="route-note">Get off at Keisei Nippori Station</span>
+</div>
+<span class="route-duration">0 min</span>
+</div>
+
+<div class="route-step">
+<div class="route-node">⬆️</div>
+<div class="route-label">
+<span class="route-title">Go upstairs</span>
+<span class="route-note">Follow "JR Transfer" signs</span>
+</div>
+<span class="route-duration">2 min</span>
+</div>
+
+<div class="route-step">
+<div class="route-node">🎫</div>
+<div class="route-label">
+<span class="route-title">Transfer Gate</span>
+<span class="route-note">Tap IC card or use JR ticket</span>
+</div>
+<span class="route-duration">1 min</span>
+</div>
+
+<div class="route-step">
+<div class="route-node">🟢</div>
+<div class="route-label">
+<span class="route-title">JR Yamanote Line</span>
+<span class="route-note">Direction: Ueno → Tokyo → Shinjuku</span>
+</div>
+<span class="route-duration">22 min</span>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<div class="card-header">
+<div>
+<h3 class="card-title">⚡ Quick Transfer Guide</h3>
+</div>
+</div>
+
+<div class="checklist">
+
+<label class="check-item required" data-required="true">
+<span class="check-box"></span>
+<span class="check-label">Follow JR Transfer signs</span>
+<span class="check-status">Required</span>
+</label>
+
+<label class="check-item">
+<span class="check-box"></span>
+<span class="check-label">Tap Suica / IC card at JR transfer gate</span>
+<span class="check-status">IC Card</span>
+</label>
+
+<label class="check-item">
+<span class="check-box"></span>
+<span class="check-label">Board JR Yamanote Line (Green)</span>
+<span class="check-status">Platform</span>
+</label>
+
+<label class="check-item required" data-required="true">
+<span class="check-box"></span>
+<span class="check-label">Confirm train is heading toward Shinjuku</span>
+<span class="check-status">Required</span>
+</label>
+
+</div>
+</div>
+
+<div class="mini-map">
+
+<div class="map-road horizontal"></div>
+<div class="map-road vertical"></div>
+
+<div class="map-pin station">🚆 Skyliner</div>
+<div class="map-pin hotel">🟢 JR Transfer</div>
+<div class="map-pin godzilla">🚉 Yamanote Platform</div>
+
+</div>
+
+<div class="card screenshot-card">
+
+<div class="card-header">
+<div>
+<h3 class="card-title">📸 Screenshot Placeholder</h3>
+<p class="card-subtitle">We'll replace this with your own transfer screenshots.</p>
+</div>
+</div>
+
+<label class="photo-upload">
+
+<span>
+
+<span class="photo-upload-icon">📷</span>
+
+<span class="photo-upload-title">Upload Nippori Transfer Screenshot</span>
+
+<span class="photo-upload-caption">
+Transfer Gate • Platform Sign • JR Direction
+</span>
+
+</span>
+
+<input type="file" hidden accept="image/*" data-photo-upload>
+
+</label>
+
+<div class="photo-preview" hidden>
+<img alt="Transfer Screenshot">
+<div class="photo-actions">
+<span class="photo-chip">🚉 Nippori</span>
+<span class="photo-chip">Saved locally</span>
+</div>
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-header">
+<div>
+<h3 class="card-title">💡 Sakura Tips</h3>
+</div>
+</div>
+
+<ul>
+<li>Don't exit the station completely—follow the JR Transfer signs.</li>
+<li>If using an IC card, simply tap through the JR transfer gate.</li>
+<li>If you bought separate tickets, follow the transfer gate instructions carefully.</li>
+<li>The transfer is usually only a few minutes if you follow the signs.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<div class="card-header">
+<div>
+<h3 class="card-title">📚 Official Guide</h3>
+<p class="card-subtitle">Useful if you want step-by-step station guidance.</p>
+</div>
+</div>
+
+<a class="btn btn-block"
+href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/nippori_transfer.php"
+target="_blank">
+Open Official Nippori Transfer Guide
+</a>
+
+</div>
+
+<div class="memory-card card">
+
+<div class="card-header">
+<div>
+<h3 class="card-title">📝 Transfer Notes</h3>
+</div>
+</div>
+
+<textarea class="note-field"
+placeholder="How easy was the transfer? Anything worth remembering?"
+data-save></textarea>
+
+<div class="rating">
+<button>⭐</button>
+<button>⭐</button>
+<button>⭐</button>
+<button>⭐</button>
+<button>⭐</button>
+</div>
+
+</div>
+
+<div class="btn-row">
+
+<button class="btn btn-secondary" data-previous-step>
+← Bus vs Skyliner
+</button>
+
+<button class="btn" data-next-step>
+Continue to Shinjuku →
+</button>
+
+</div>
+
+</section>
+
+<section id="shinjuku" class="card stack" data-step-label="Shinjuku Arrival">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🚉 Tokyo Arrival</div>
+      <h2 class="card-title">Welcome to Shinjuku</h2>
+      <p class="card-subtitle">Get outside first, then walk toward Kabukichō and your hotel.</p>
+    </div>
+    <div class="card-icon">🌃</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Exit on the East / Kabukichō side, find the Godzilla landmark, then continue to APA Hotel.</p>
+      </div>
+      <span class="badge badge-success">Final Walk</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">🚆</div>
+        <div class="route-label">
+          <span class="route-title">Arrive at JR Shinjuku</span>
+          <span class="route-note">Stay together and keep luggage close</span>
+        </div>
+        <span class="route-duration">Now</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🚪</div>
+        <div class="route-label">
+          <span class="route-title">Follow East Exit / Kabukichō signs</span>
+          <span class="route-note">Do not rely on GPS underground</span>
+        </div>
+        <span class="route-duration">5–10 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🦖</div>
+        <div class="route-label">
+          <span class="route-title">Find Godzilla Road</span>
+          <span class="route-note">Use the Godzilla Head as your landmark</span>
+        </div>
+        <span class="route-duration">3–5 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">APA Hotel Shinjuku-Kabukicho Tower</span>
+          <span class="route-note">Base Camp established</span>
+        </div>
+        <span class="route-duration">5–8 min</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Reached JR Shinjuku Station</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Exited on the East / Kabukichō side</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Found Godzilla Road landmark</span>
+      <span class="check-status">Landmark</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Reached APA Hotel</span>
+      <span class="check-status">Required</span>
+    </label>
+  </div>
+
+  <div class="mini-map" aria-label="Simplified Shinjuku hotel area map">
+    <div class="map-road horizontal"></div>
+    <div class="map-road vertical"></div>
+
+    <div class="map-pin station">🚉 Shinjuku</div>
+    <div class="map-pin godzilla">🦖 Godzilla</div>
+    <div class="map-pin hotel">🏨 APA Hotel</div>
+    <div class="map-pin donki">🛍 Donki</div>
+    <div class="map-pin ichiran">🍜 Ichiran</div>
+    <div class="map-pin familymart">🏪 FamilyMart</div>
+
+    <span class="map-time" style="left:43%;bottom:9%;">🚶 8–10 min</span>
+    <span class="map-time" style="left:54%;bottom:31%;">🚶 3 min</span>
+    <span class="map-time" style="left:18%;top:44%;">🚶 5 min</span>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Shinjuku Exit Reference</h3>
+        <p class="card-subtitle">Add your own East Exit, Kabukichō sign, or street screenshot.</p>
+      </div>
+      <span class="badge">Guide Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🚪</span>
+        <span class="photo-upload-title">Add Shinjuku Screenshot</span>
+        <span class="photo-upload-caption">Exit sign, road crossing, Godzilla landmark, or hotel route</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded Shinjuku arrival reference">
+      <div class="photo-actions">
+        <span class="photo-chip">🚉 Shinjuku</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">⚠️ Night Safety</h3>
+        <p class="card-subtitle">Kabukichō is lively—keep it simple and stay on the main streets.</p>
+      </div>
+      <div class="card-icon">🛡️</div>
+    </div>
+
+    <ul>
+      <li>Ignore club promoters and people inviting you into bars.</li>
+      <li>Keep luggage beside you and avoid blocking station exits.</li>
+      <li>Get outside before using Maps—GPS can be unreliable underground.</li>
+      <li>If confused, search the hotel directly and follow the walking route.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📍 Quick Navigation</h3>
+        <p class="card-subtitle">One tap to open the final walking route.</p>
+      </div>
+      <div class="card-icon">🗺️</div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/dir/?api=1&origin=JR+Shinjuku+Station+East+Exit&destination=APA+Hotel+Shinjuku-Kabukicho+Tower&travelmode=walking"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🗺️</span>
+        <span>
+          <span class="resource-title">Google Maps</span>
+          <span class="resource-description">Walk to the hotel</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://maps.apple.com/?saddr=JR+Shinjuku+Station+East+Exit&daddr=APA+Hotel+Shinjuku-Kabukicho+Tower&dirflg=w"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🍎</span>
+        <span>
+          <span class="resource-title">Apple Maps</span>
+          <span class="resource-description">Walking directions</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/search/?api=1&query=Godzilla+Head+Shinjuku"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🦖</span>
+        <span>
+          <span class="resource-title">Godzilla Head</span>
+          <span class="resource-description">Find the landmark</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/search/?api=1&query=APA+Hotel+Shinjuku-Kabukicho+Tower"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🏨</span>
+        <span>
+          <span class="resource-title">APA Hotel</span>
+          <span class="resource-description">Open hotel location</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Tokyo Moment</div>
+    <blockquote>
+      Stop for thirty seconds.<br>
+      Look up.<br>
+      You are finally in Tokyo.
+    </blockquote>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 First Tokyo Memory</h3>
+        <p class="card-subtitle">Save your first Shinjuku night photo here.</p>
+      </div>
+      <div class="card-icon">❤️</div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🌃</span>
+        <span class="photo-upload-title">Add First Tokyo Photo</span>
+        <span class="photo-upload-caption">Neon street, Godzilla, hotel arrival, or couple selfie</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="First Tokyo night memory">
+      <div class="photo-actions">
+        <span class="photo-chip">🌃 Shinjuku</span>
+        <span class="photo-chip">❤️ Favourite</span>
+      </div>
+    </div>
+
+    <textarea
+      id="shinjuku-notes"
+      class="note-field"
+      placeholder="How did it feel arriving in Tokyo?"
+      data-save
+    ></textarea>
+
+    <div class="rating" id="shinjuku-rating" aria-label="Shinjuku arrival rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Nippori Transfer
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Hotel Check-in →
+    </button>
+  </div>
+
+</section>
+
+<section id="hotel" class="card stack" data-step-label="Hotel Check-in">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🏨 Base Camp</div>
+      <h2 class="card-title">Hotel Check-in</h2>
+      <p class="card-subtitle">Drop your bags, recharge, and officially begin your Tokyo adventure.</p>
+    </div>
+    <div class="card-icon">🛎️</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Check in smoothly, settle into your room, then get ready for your first night out.</p>
+      </div>
+      <span class="badge badge-success">Base Camp</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">Arrive at APA Hotel Shinjuku-Kabukicho Tower</span>
+          <span class="route-note">Confirm booking and passport</span>
+        </div>
+        <span class="route-duration">Now</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🪪</div>
+        <div class="route-label">
+          <span class="route-title">Check in</span>
+          <span class="route-note">Collect room key and hotel information</span>
+        </div>
+        <span class="route-duration">5–10 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🧳</div>
+        <div class="route-label">
+          <span class="route-title">Drop luggage</span>
+          <span class="route-note">Freshen up before dinner</span>
+        </div>
+        <span class="route-duration">10 min</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Passport presented at reception</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Received room key</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Connected to hotel Wi-Fi</span>
+      <span class="check-status">Optional</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Room inspected (air-con, bathroom, luggage)</span>
+      <span class="check-status">Quick check</span>
+    </label>
+  </div>
+
+  <div class="mini-map">
+    <div class="map-road horizontal"></div>
+    <div class="map-road vertical"></div>
+
+    <div class="map-pin hotel">🏨 APA Hotel</div>
+    <div class="map-pin donki">🛍 Don Quijote</div>
+    <div class="map-pin ichiran">🍜 Ichiran</div>
+    <div class="map-pin familymart">🏪 FamilyMart</div>
+
+    <span class="map-time" style="left:50%;top:28%;">🚶2 min</span>
+    <span class="map-time" style="left:28%;top:48%;">🚶5 min</span>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Hotel Reference</h3>
+        <p class="card-subtitle">Save your hotel entrance or room photo.</p>
+      </div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🏨</span>
+        <span class="photo-upload-title">Upload Hotel Photo</span>
+        <span class="photo-upload-caption">Hotel entrance, lobby or room</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Hotel photo">
+      <div class="photo-actions">
+        <span class="photo-chip">🏨 Base Camp</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">💡 Hotel Tips</h3>
+      </div>
+    </div>
+
+    <ul>
+      <li>Take a photo of your room number.</li>
+      <li>Keep the room key with you whenever you leave.</li>
+      <li>Locate the nearest convenience store for snacks and drinks.</li>
+      <li>Charge all devices before heading out again.</li>
+    </ul>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 First Impression</h3>
+        <p class="card-subtitle">What was your first impression of the hotel?</p>
+      </div>
+    </div>
+
+    <textarea class="note-field"
+      placeholder="Room size, cleanliness, view, amenities..."
+      data-save></textarea>
+
+    <div class="rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Shinjuku Arrival
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Dinner →
+    </button>
+  </div>
+
+</section>
+
+<section id="dinner" class="card stack" data-step-label="Dinner Mission">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🍜 First Tokyo Meal</div>
+      <h2 class="card-title">Dinner Mission</h2>
+      <p class="card-subtitle">Choose the plan that matches your energy after check-in.</p>
+    </div>
+    <div class="card-icon">🥢</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Enjoy Ichiran if you still have energy. Use the convenience-store fallback if you are exhausted.</p>
+      </div>
+      <span class="badge badge-success">Flexible Plan</span>
+    </div>
+
+    <div class="route-choice">
+      <article class="route-option recommended">
+        <span class="badge badge-success">Main Quest</span>
+        <h3>🍜 Ichiran Ramen</h3>
+        <p>Your planned first-night ramen experience around Shinjuku.</p>
+
+        <div class="stack">
+          <span class="pill">🚶 Short walk</span>
+          <span class="pill">🥢 Tonkotsu ramen</span>
+          <span class="pill">📸 First food memory</span>
+        </div>
+
+        <a
+          class="btn btn-success btn-block"
+          href="https://www.google.com/maps/search/?api=1&query=Ichiran+Ramen+Shinjuku"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open Ichiran in Maps
+        </a>
+      </article>
+
+      <div class="route-choice-divider">or</div>
+
+      <article class="route-option">
+        <span class="badge">Low-Energy Backup</span>
+        <h3>🏪 Convenience Store</h3>
+        <p>Pick up a light meal, drinks, and breakfast supplies near the hotel.</p>
+
+        <div class="stack">
+          <span class="pill">🍙 Onigiri</span>
+          <span class="pill">🍗 Hot snack</span>
+          <span class="pill">🥤 Drinks</span>
+        </div>
+
+        <a
+          class="btn btn-secondary btn-block"
+          href="https://www.google.com/maps/search/?api=1&query=Convenience+store+near+APA+Hotel+Shinjuku-Kabukicho+Tower"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Find Nearby Store
+        </a>
+      </article>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🔋 Energy Check</h3>
+        <p class="card-subtitle">Pick one without guilt.</p>
+      </div>
+      <div class="card-icon">⚡</div>
+    </div>
+
+    <div class="checklist">
+      <label class="check-item">
+        <span class="check-box"></span>
+        <span class="check-label">😀 Still energetic — go to Ichiran</span>
+        <span class="check-status">Main route</span>
+      </label>
+
+      <label class="check-item">
+        <span class="check-box"></span>
+        <span class="check-label">😴 Exhausted — buy food nearby and rest</span>
+        <span class="check-status">Backup</span>
+      </label>
+
+      <label class="check-item required" data-required="true">
+        <span class="check-box"></span>
+        <span class="check-label">Dinner plan selected</span>
+        <span class="check-status">Required</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🍜 Ichiran Mini Guide</h3>
+        <p class="card-subtitle">A simple first-timer flow.</p>
+      </div>
+      <div class="card-icon">🎫</div>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">1</div>
+        <div class="route-label">
+          <span class="route-title">Buy meal ticket</span>
+          <span class="route-note">Choose ramen and any add-ons</span>
+        </div>
+        <span class="route-duration">First</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">2</div>
+        <div class="route-label">
+          <span class="route-title">Complete preference sheet</span>
+          <span class="route-note">Richness, garlic, spice, noodle firmness</span>
+        </div>
+        <span class="route-duration">Next</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">3</div>
+        <div class="route-label">
+          <span class="route-title">Take your seat</span>
+          <span class="route-note">Place ticket and sheet in front of you</span>
+        </div>
+        <span class="route-duration">Then</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">4</div>
+        <div class="route-label">
+          <span class="route-title">Enjoy the ramen</span>
+          <span class="route-note">Take one photo before the first bite</span>
+        </div>
+        <span class="route-duration">Finish</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Took a photo before eating</span>
+      <span class="check-status">Memory</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Tried one new Japanese snack or add-on</span>
+      <span class="check-status">Bonus</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Dinner completed</span>
+      <span class="check-status">Required</span>
+    </label>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Dinner Reference</h3>
+        <p class="card-subtitle">Add the storefront, ticket machine, menu, or first meal photo.</p>
+      </div>
+      <span class="badge">Food Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🍜</span>
+        <span class="photo-upload-title">Add Dinner Photo</span>
+        <span class="photo-upload-caption">Ichiran entrance, ramen, convenience-store haul, or couple photo</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded dinner memory">
+      <div class="photo-actions">
+        <span class="photo-chip">🍜 First Meal</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card couple-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">❤️ Couple Mission</h3>
+        <p class="card-subtitle">Put both phones away for the first ten minutes of dinner.</p>
+      </div>
+      <div class="card-icon">🥰</div>
+    </div>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Ten phone-free minutes together</span>
+      <span class="check-status">Memory</span>
+    </label>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Tokyo Moment</div>
+    <blockquote>
+      Your first meal does not need to be perfect.<br>
+      It only needs to feel like the beginning.
+    </blockquote>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 Dinner Review</h3>
+        <p class="card-subtitle">Save what you ate and whether you would return.</p>
+      </div>
+      <div class="card-icon">⭐</div>
+    </div>
+
+    <textarea
+      id="dinner-notes"
+      class="note-field"
+      placeholder="What did we order? Queue time? Best bite? Would we return?"
+      data-save
+    ></textarea>
+
+    <div class="rating" id="dinner-rating" aria-label="Dinner rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Hotel Check-in
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Night Walk →
+    </button>
+  </div>
+
+</section>
+
+<section id="night-walk" class="card stack" data-step-label="Night Walk">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🌙 First Night in Tokyo</div>
+      <h2 class="card-title">Night Walk</h2>
+      <p class="card-subtitle">No rushing. Wander, explore, and enjoy your first evening together.</p>
+    </div>
+    <div class="card-icon">🌃</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Take a relaxed walk around Kabukichō, enjoy the lights, and return to the hotel feeling excited for tomorrow.</p>
+      </div>
+      <span class="badge badge-success">Easy Pace</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">Leave APA Hotel</span>
+          <span class="route-note">Bring only essentials</span>
+        </div>
+        <span class="route-duration">Start</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🦖</div>
+        <div class="route-label">
+          <span class="route-title">Godzilla Head</span>
+          <span class="route-note">Your first Tokyo landmark</span>
+        </div>
+        <span class="route-duration">3 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🛍️</div>
+        <div class="route-label">
+          <span class="route-title">Don Quijote</span>
+          <span class="route-note">Browse snacks and souvenirs</span>
+        </div>
+        <span class="route-duration">5 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🏪</div>
+        <div class="route-label">
+          <span class="route-title">FamilyMart / Lawson</span>
+          <span class="route-note">Grab breakfast or late-night snacks</span>
+        </div>
+        <span class="route-duration">5 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">Return to Hotel</span>
+          <span class="route-note">Recharge for tomorrow</span>
+        </div>
+        <span class="route-duration">Finish</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mini-map">
+    <div class="map-road horizontal"></div>
+    <div class="map-road vertical"></div>
+
+    <div class="map-pin hotel">🏨 Hotel</div>
+    <div class="map-pin godzilla">🦖</div>
+    <div class="map-pin donki">🛍️</div>
+    <div class="map-pin familymart">🏪</div>
+    <div class="map-pin ichiran">🍜</div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Visited Godzilla Head</span>
+      <span class="check-status">Landmark</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Walked through Kabukichō together</span>
+      <span class="check-status">Explore</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Bought snacks for tomorrow</span>
+      <span class="check-status">Optional</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Returned safely to the hotel</span>
+      <span class="check-status">Required</span>
+    </label>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🌟 Suggested Stops</h3>
+      </div>
+    </div>
+
+    <div class="resource-grid">
+      <a class="resource-card" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Godzilla+Head+Shinjuku">
+        <span class="resource-icon">🦖</span>
+        <span>
+          <span class="resource-title">Godzilla Head</span>
+          <span class="resource-description">Iconic Shinjuku landmark</span>
+        </span>
+      </a>
+
+      <a class="resource-card" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Don+Quijote+Kabukicho">
+        <span class="resource-icon">🛍️</span>
+        <span>
+          <span class="resource-title">Don Quijote</span>
+          <span class="resource-description">Shopping & souvenirs</span>
+        </span>
+      </a>
+
+      <a class="resource-card" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Kabukicho+Tokyo">
+        <span class="resource-icon">🌃</span>
+        <span>
+          <span class="resource-title">Kabukichō</span>
+          <span class="resource-description">Night atmosphere</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🛡️ Safety Tips</h3>
+      </div>
+    </div>
+
+    <ul>
+      <li>Stay on the main streets with good lighting.</li>
+      <li>Ignore touts inviting you into bars or clubs.</li>
+      <li>Keep your valuables secure.</li>
+      <li>If tired, head back and rest—Tokyo will still be here tomorrow.</li>
+    </ul>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Night Memories</h3>
+        <p class="card-subtitle">Capture your favourite neon scene.</p>
+      </div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🌃</span>
+        <span class="photo-upload-title">Upload Night Walk Photo</span>
+        <span class="photo-upload-caption">Neon lights, Godzilla, streets, or couple selfie</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Night walk memory">
+      <div class="photo-actions">
+        <span class="photo-chip">🌙 Night Walk</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card couple-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">❤️ Couple Mission</h3>
+        <p class="card-subtitle">Take one favourite photo together under the Tokyo lights.</p>
+      </div>
+      <div class="card-icon">📷</div>
+    </div>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Captured our favourite first-night photo</span>
+      <span class="check-status">Memory</span>
+    </label>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Tokyo Moment</div>
+    <blockquote>
+      You don't have to see everything tonight.<br>
+      Sometimes the best memory is simply walking hand in hand through a city you've dreamed of visiting.
+    </blockquote>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 First Night Journal</h3>
+        <p class="card-subtitle">Write down how your first evening felt.</p>
+      </div>
+    </div>
+
+    <textarea class="note-field"
+      placeholder="Favourite moment, funniest thing that happened, or tomorrow's excitement..."
+      data-save></textarea>
+
+    <div class="rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" data-previous-step>
+      ← Dinner Mission
+    </button>
+
+    <button class="btn" data-next-step>
+      Continue to Resources →
+    </button>
+  </div>
+
+</section>
+
+<section id="resources" class="card stack" data-step-label="Resources">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">📚 Quick Access</div>
+      <h2 class="card-title">Mission 01 Resources</h2>
+      <p class="card-subtitle">Official links, live navigation, community guidance, and emergency information in one place.</p>
+    </div>
+    <div class="card-icon">🧰</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">⭐ Pinned Essentials</h3>
+        <p class="card-subtitle">The four buttons you are most likely to need tonight.</p>
+      </div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/search/?api=1&query=APA+Hotel+Shinjuku-Kabukicho+Tower"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🏨</span>
+        <span>
+          <span class="resource-title">Hotel Location</span>
+          <span class="resource-description">Open APA Hotel in Google Maps</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://maps.apple.com/?q=APA+Hotel+Shinjuku-Kabukicho+Tower"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🍎</span>
+        <span>
+          <span class="resource-title">Apple Maps</span>
+          <span class="resource-description">Open your hotel location</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.airport-bus-alliance.com/limousinebus/result-t.html?airport=%E6%88%90%E7%94%B0%E7%A9%BA%E6%B8%AF&area=%E6%96%B0%E5%AE%BF%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC&frto=1&lang=en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🚌</span>
+        <span>
+          <span class="resource-title">Airport Bus</span>
+          <span class="resource-description">Narita to Kabukicho Tower timetable</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="http://xhslink.com/o/3Hfaum2Q0bf"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🎥</span>
+        <span>
+          <span class="resource-title">Rednote Guide</span>
+          <span class="resource-description">Skyliner ticket and platform walkthrough</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🛬 Narita Airport</h3>
+        <p class="card-subtitle">Arrival procedures and Terminal 2 navigation.</p>
+      </div>
+      <div class="card-icon">✈️</div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www.narita-airport.jp/en/map/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🗺️</span>
+        <span>
+          <span class="resource-title">Airport Map</span>
+          <span class="resource-description">Interactive terminal map</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.narita-airport.jp/en/company/media-center/publications-pamphlets/kannaimap/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">📄</span>
+        <span>
+          <span class="resource-title">Terminal 2 PDF</span>
+          <span class="resource-description">Official passenger guide map</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://services.digital.go.jp/en/visit-japan-web/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🛂</span>
+        <span>
+          <span class="resource-title">Visit Japan Web</span>
+          <span class="resource-description">Arrival procedure information</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.vjw.digital.go.jp/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">📱</span>
+        <span>
+          <span class="resource-title">Visit Japan Login</span>
+          <span class="resource-description">Open your immigration QR</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🚆 Train & Station Guides</h3>
+        <p class="card-subtitle">Official rail references for Skyliner, Nippori, and Shinjuku.</p>
+      </div>
+      <div class="card-icon">🚉</div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/index.php"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🚆</span>
+        <span>
+          <span class="resource-title">Skyliner Official</span>
+          <span class="resource-description">Timetable, tickets, and access</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_0501.php"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🧭</span>
+        <span>
+          <span class="resource-title">Skyliner Route Map</span>
+          <span class="resource-description">Narita to Nippori and Ueno</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/nippori_transfer.php"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🔁</span>
+        <span>
+          <span class="resource-title">Nippori Transfer</span>
+          <span class="resource-description">Keisei to JR walkthrough</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.jreast.co.jp/e/stations/e866.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🚪</span>
+        <span>
+          <span class="resource-title">Shinjuku Station Map</span>
+          <span class="resource-description">JR East floor maps</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🏨 Hotel & Food</h3>
+        <p class="card-subtitle">Your base camp and first dinner options.</p>
+      </div>
+      <div class="card-icon">🍜</div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www3.apahotel.com/hotel/syutoken/tokyo/shinjuku-kabukichotower/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🏨</span>
+        <span>
+          <span class="resource-title">APA Hotel Official</span>
+          <span class="resource-description">Address, phone, and hotel details</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="tel:+81351553811"
+      >
+        <span class="resource-icon">☎️</span>
+        <span>
+          <span class="resource-title">Call Hotel</span>
+          <span class="resource-description">+81 3-5155-3811</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://en.ichiran.com/index_en.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🍜</span>
+        <span>
+          <span class="resource-title">Ichiran Official</span>
+          <span class="resource-description">Store and ordering information</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/search/?api=1&query=Ichiran+Ramen+Shinjuku"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">📍</span>
+        <span>
+          <span class="resource-title">Find Ichiran</span>
+          <span class="resource-description">Open nearby Shinjuku locations</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🗺️ Live Navigation</h3>
+        <p class="card-subtitle">These buttons require an internet connection.</p>
+      </div>
+      <div class="card-icon">📡</div>
+    </div>
+
+    <div class="resource-grid">
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/dir/?api=1&origin=Narita+Airport+Terminal+2&destination=APA+Hotel+Shinjuku-Kabukicho+Tower&travelmode=transit"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🗺️</span>
+        <span>
+          <span class="resource-title">Narita → Hotel</span>
+          <span class="resource-description">Google transit directions</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://maps.apple.com/?saddr=Narita+Airport+Terminal+2&daddr=APA+Hotel+Shinjuku-Kabukicho+Tower&dirflg=r"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🍎</span>
+        <span>
+          <span class="resource-title">Apple Transit</span>
+          <span class="resource-description">Open the full route</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/dir/?api=1&origin=JR+Shinjuku+Station+East+Exit&destination=APA+Hotel+Shinjuku-Kabukicho+Tower&travelmode=walking"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🚶</span>
+        <span>
+          <span class="resource-title">Shinjuku → Hotel</span>
+          <span class="resource-description">Google walking directions</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://maps.apple.com/?saddr=JR+Shinjuku+Station+East+Exit&daddr=APA+Hotel+Shinjuku-Kabukicho+Tower&dirflg=w"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">📍</span>
+        <span>
+          <span class="resource-title">Apple Walking Route</span>
+          <span class="resource-description">Final walk to base camp</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🆘 Emergency & Lost Mode</h3>
+        <p class="card-subtitle">Keep this section available offline.</p>
+      </div>
+      <div class="card-icon">🛟</div>
+    </div>
+
+    <div class="resource-grid">
+      <a class="resource-card" href="tel:110">
+        <span class="resource-icon">🚔</span>
+        <span>
+          <span class="resource-title">Police</span>
+          <span class="resource-description">Call 110</span>
+        </span>
+      </a>
+
+      <a class="resource-card" href="tel:119">
+        <span class="resource-icon">🚑</span>
+        <span>
+          <span class="resource-title">Ambulance / Fire</span>
+          <span class="resource-description">Call 119</span>
+        </span>
+      </a>
+
+      <a
+        class="resource-card"
+        href="https://www.google.com/maps/search/?api=1&query=APA+Hotel+Shinjuku-Kabukicho+Tower"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="resource-icon">🏨</span>
+        <span>
+          <span class="resource-title">Lost? Find Hotel</span>
+          <span class="resource-description">Open base camp location</span>
+        </span>
+      </a>
+
+      <button
+        class="resource-card"
+        type="button"
+        data-scroll-to="journey-overview"
+      >
+        <span class="resource-icon">🧭</span>
+        <span>
+          <span class="resource-title">Back to Route</span>
+          <span class="resource-description">Return to Mission 01 overview</span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Offline Reference Library</h3>
+        <p class="card-subtitle">Add screenshots you may need when data is weak.</p>
+      </div>
+      <span class="badge badge-success">Offline Friendly</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🖼️</span>
+        <span class="photo-upload-title">Add Essential Screenshot</span>
+        <span class="photo-upload-caption">Hotel address, station exit, train platform, or airport map</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded offline reference">
+      <div class="photo-actions">
+        <span class="photo-chip">📴 Offline</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 Quick Notes</h3>
+        <p class="card-subtitle">Save any useful link, address, or reminder.</p>
+      </div>
+      <div class="card-icon">✍️</div>
+    </div>
+
+    <textarea
+      id="resources-notes"
+      class="note-field"
+      placeholder="Booking reference, room number, useful exit, last train, or anything important..."
+      data-save
+    ></textarea>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Night Walk
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Finish Mission 01 →
+    </button>
+  </div>
+
+</section>
+
+<section id="mission-complete" class="card stack" data-step-label="Mission Complete">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🏆 Mission Accomplished</div>
+      <h2 class="card-title">Mission 01 Complete</h2>
+      <p class="card-subtitle">You made it from Narita Airport to your hotel and completed your first night in Tokyo.</p>
+    </div>
+    <div class="card-icon">🎉</div>
+  </div>
+
+  <div class="card hero-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🌸 Congratulations!</h3>
+        <p class="card-subtitle">Your Tokyo adventure has officially begun.</p>
+      </div>
+      <span class="badge badge-success">Completed</span>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" style="width:100%;"></div>
+    </div>
+
+    <div class="mission-meta">
+      <div class="meta-tile">
+        <span class="meta-label">Progress</span>
+        <span class="meta-value" data-progress-percent>100%</span>
+      </div>
+
+      <div class="meta-tile">
+        <span class="meta-label">Tasks</span>
+        <span class="meta-value" data-progress-count>Completed</span>
+      </div>
+
+      <div class="meta-tile">
+        <span class="meta-label">Mission</span>
+        <span class="meta-value">01 / 07</span>
+      </div>
+
+      <div class="meta-tile">
+        <span class="meta-label">Status</span>
+        <span class="meta-value">Base Camp Ready</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📜 Journey Recap</h3>
+      </div>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step"><div class="route-node">🛬</div><div class="route-label"><span class="route-title">Arrived at Narita</span></div></div>
+      <div class="route-step"><div class="route-node">🛂</div><div class="route-label"><span class="route-title">Cleared Immigration</span></div></div>
+      <div class="route-step"><div class="route-node">🧳</div><div class="route-label"><span class="route-title">Collected Luggage</span></div></div>
+      <div class="route-step"><div class="route-node">🚆</div><div class="route-label"><span class="route-title">Reached Shinjuku</span></div></div>
+      <div class="route-step"><div class="route-node">🏨</div><div class="route-label"><span class="route-title">Checked In</span></div></div>
+      <div class="route-step"><div class="route-node">🍜</div><div class="route-label"><span class="route-title">First Tokyo Dinner</span></div></div>
+      <div class="route-step"><div class="route-node">🌙</div><div class="route-label"><span class="route-title">First Night Walk</span></div></div>
+    </div>
+  </div>
+
+  <div class="card couple-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">❤️ Favourite Memory</h3>
+        <p class="card-subtitle">Choose the photo that best represents your first night.</p>
+      </div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">📸</span>
+        <span class="photo-upload-title">Upload Favourite Photo</span>
+        <span class="photo-upload-caption">This becomes Mission 01's cover memory.</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Mission cover photo">
+      <div class="photo-actions">
+        <span class="photo-chip">🏆 Favourite</span>
+        <span class="photo-chip">Mission 01</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 End of Day Reflection</h3>
+      </div>
+    </div>
+
+    <textarea class="note-field"
+      placeholder="How did today feel? What surprised you? What are you most excited for tomorrow?"
+      data-save></textarea>
+
+    <div class="rating" aria-label="Mission rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="card tokyo-moment">
+    <div class="eyebrow">🌸 Tokyo Moment</div>
+    <blockquote>
+      You dreamed about this journey.<br>
+      Now you're here.<br><br>
+      Rest well.<br>
+      Tomorrow, Tokyo is yours to explore.
+    </blockquote>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🚀 Next Mission</h3>
+        <p class="card-subtitle">Mission 02 — Exploring Tokyo</p>
+      </div>
+      <div class="card-icon">🗼</div>
+    </div>
+
+    <ul>
+      <li>☀️ Morning breakfast</li>
+      <li>⛩️ Asakusa & Sensō-ji</li>
+      <li>🍙 Local food discoveries</li>
+      <li>📸 Iconic Tokyo photos</li>
+    </ul>
+
+    <button class="btn btn-block" type="button">
+      🔒 Unlock Mission 02
+    </button>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Resources
+    </button>
+
+    <button class="btn" type="button" data-scroll-to="hero">
+      ⬆ Back to Dashboard
+    </button>
+  </div>
+
+</section>
+    </main>
+
+    <nav class="bottom-nav glass" aria-label="Mission navigation">
+      <button type="button" class="active" aria-label="Home">
+        <span aria-hidden="true">🏠</span><br>Home
+      </button>
+      <button type="button" aria-label="Route">
+        <span aria-hidden="true">🗺️</span><br>Route
+      </button>
+      <button type="button" aria-label="Memory">
+        <span aria-hidden="true">📸</span><br>Memory
+      </button>
+      <button type="button" aria-label="Journal">
+        <span aria-hidden="true">❤️</span><br>Journal
+      </button>
+      <button type="button" aria-label="Resources">
+        <span aria-hidden="true">📚</span><br>Resources
+      </button>
+    </nav>
+  </div>
+
+  <noscript>
+    <div style="padding:1rem;color:white;background:#7f1d1d;">
+      Project Sakura needs JavaScript for saved progress, notes, ratings, and photo previews.
+    </div>
+  </noscript>
+</body>
+</html>

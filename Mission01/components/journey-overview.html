@@ -1,0 +1,177 @@
+<section id="journey-overview" class="card route-card stack" data-step-label="Journey Overview">
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🗺️ Mission Route</div>
+      <h2 class="card-title">Narita → Shinjuku</h2>
+      <p class="card-subtitle">Your full arrival route at a glance.</p>
+    </div>
+
+    <div class="card-icon">🧭</div>
+  </div>
+
+  <div class="route-list" aria-label="Mission 01 journey route">
+    <div class="route-step is-current" data-journey-step>
+      <div class="route-node">🛬</div>
+      <div class="route-label">
+        <span class="route-title">Narita Airport Terminal 2</span>
+        <span class="route-note">Arrival at 20:40</span>
+      </div>
+      <span class="route-duration">Start</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🛂</div>
+      <div class="route-label">
+        <span class="route-title">Immigration</span>
+        <span class="route-note">Passport + Visit Japan Web QR</span>
+      </div>
+      <span class="route-duration">20–60 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🧳</div>
+      <div class="route-label">
+        <span class="route-title">Collect Luggage</span>
+        <span class="route-note">Check the carousel for your flight</span>
+      </div>
+      <span class="route-duration">10–30 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚌</div>
+      <div class="route-label">
+        <span class="route-title">Choose Transport</span>
+        <span class="route-note">Bus if convenient, otherwise Skyliner</span>
+      </div>
+      <span class="route-duration">Decision</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚆</div>
+      <div class="route-label">
+        <span class="route-title">Skyliner to Nippori</span>
+        <span class="route-note">Use this route if the bus timing is poor</span>
+      </div>
+      <span class="route-duration">~36 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🚉</div>
+      <div class="route-label">
+        <span class="route-title">Nippori Transfer</span>
+        <span class="route-note">JR Yamanote Line toward Shinjuku</span>
+      </div>
+      <span class="route-duration">6–10 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🌃</div>
+      <div class="route-label">
+        <span class="route-title">Shinjuku Arrival</span>
+        <span class="route-note">Exit toward Kabukichō</span>
+      </div>
+      <span class="route-duration">~22 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🏨</div>
+      <div class="route-label">
+        <span class="route-title">APA Hotel Shinjuku-Kabukicho Tower</span>
+        <span class="route-note">Base Camp for 6 nights</span>
+      </div>
+      <span class="route-duration">🚶 8–10 min</span>
+    </div>
+
+    <div class="route-step" data-journey-step>
+      <div class="route-node">🍜</div>
+      <div class="route-label">
+        <span class="route-title">Dinner Mission</span>
+        <span class="route-note">Ichiran or a convenience-store fallback</span>
+      </div>
+      <span class="route-duration">Optional</span>
+    </div>
+  </div>
+
+  <div class="route-choice" aria-label="Airport transport decision">
+    <article class="route-option recommended">
+      <span class="badge badge-success">Recommended if available soon</span>
+      <h3>🚌 Airport Bus</h3>
+      <p>No transfer and easier with luggage.</p>
+      <a
+        class="btn btn-success btn-block"
+        href="https://www.airport-bus-alliance.com/limousinebus/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Check Bus
+      </a>
+    </article>
+
+    <div class="route-choice-divider">or</div>
+
+    <article class="route-option">
+      <span class="badge">Reliable rail backup</span>
+      <h3>🚆 Skyliner</h3>
+      <p>Fast route through Nippori to Shinjuku.</p>
+      <a
+        class="btn btn-secondary btn-block"
+        href="https://www.keisei.co.jp/keisei/tetudou/skyliner/us/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open Skyliner
+      </a>
+    </article>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Route Screenshot</h3>
+        <p class="card-subtitle">Add your own airport or station reference later.</p>
+      </div>
+      <span class="badge">Guide Image</span>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🖼️</span>
+        <span class="photo-upload-title">Add Route Screenshot</span>
+        <span class="photo-upload-caption">Airport map, station sign, or transfer screenshot</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Uploaded route screenshot">
+      <div class="photo-actions">
+        <span class="photo-chip">📍 Mission 01</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <a
+      class="btn btn-secondary"
+      href="https://www.google.com/maps/dir/?api=1&origin=Narita+Airport+Terminal+2&destination=APA+Hotel+Shinjuku-Kabukicho+Tower&travelmode=transit"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🗺️ Google Maps
+    </a>
+
+    <a
+      class="btn btn-secondary"
+      href="https://maps.apple.com/?saddr=Narita+Airport+Terminal+2&daddr=APA+Hotel+Shinjuku-Kabukicho+Tower&dirflg=r"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🍎 Apple Maps
+    </a>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Airport Arrival →
+    </button>
+  </div>
+</section>

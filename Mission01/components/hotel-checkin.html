@@ -1,0 +1,162 @@
+<section id="hotel" class="card stack" data-step-label="Hotel Check-in">
+
+  <div class="card-header">
+    <div>
+      <div class="eyebrow">🏨 Base Camp</div>
+      <h2 class="card-title">Hotel Check-in</h2>
+      <p class="card-subtitle">Drop your bags, recharge, and officially begin your Tokyo adventure.</p>
+    </div>
+    <div class="card-icon">🛎️</div>
+  </div>
+
+  <div class="card route-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">🎯 Mission Brief</h3>
+        <p class="card-subtitle">Check in smoothly, settle into your room, then get ready for your first night out.</p>
+      </div>
+      <span class="badge badge-success">Base Camp</span>
+    </div>
+
+    <div class="route-list">
+      <div class="route-step is-current">
+        <div class="route-node">🏨</div>
+        <div class="route-label">
+          <span class="route-title">Arrive at APA Hotel Shinjuku-Kabukicho Tower</span>
+          <span class="route-note">Confirm booking and passport</span>
+        </div>
+        <span class="route-duration">Now</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🪪</div>
+        <div class="route-label">
+          <span class="route-title">Check in</span>
+          <span class="route-note">Collect room key and hotel information</span>
+        </div>
+        <span class="route-duration">5–10 min</span>
+      </div>
+
+      <div class="route-step">
+        <div class="route-node">🧳</div>
+        <div class="route-label">
+          <span class="route-title">Drop luggage</span>
+          <span class="route-note">Freshen up before dinner</span>
+        </div>
+        <span class="route-duration">10 min</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Passport presented at reception</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item required" data-required="true">
+      <span class="check-box"></span>
+      <span class="check-label">Received room key</span>
+      <span class="check-status">Required</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Connected to hotel Wi-Fi</span>
+      <span class="check-status">Optional</span>
+    </label>
+
+    <label class="check-item">
+      <span class="check-box"></span>
+      <span class="check-label">Room inspected (air-con, bathroom, luggage)</span>
+      <span class="check-status">Quick check</span>
+    </label>
+  </div>
+
+  <div class="mini-map">
+    <div class="map-road horizontal"></div>
+    <div class="map-road vertical"></div>
+
+    <div class="map-pin hotel">🏨 APA Hotel</div>
+    <div class="map-pin donki">🛍 Don Quijote</div>
+    <div class="map-pin ichiran">🍜 Ichiran</div>
+    <div class="map-pin familymart">🏪 FamilyMart</div>
+
+    <span class="map-time" style="left:50%;top:28%;">🚶2 min</span>
+    <span class="map-time" style="left:28%;top:48%;">🚶5 min</span>
+  </div>
+
+  <div class="card screenshot-card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📸 Hotel Reference</h3>
+        <p class="card-subtitle">Save your hotel entrance or room photo.</p>
+      </div>
+    </div>
+
+    <label class="photo-upload">
+      <span>
+        <span class="photo-upload-icon">🏨</span>
+        <span class="photo-upload-title">Upload Hotel Photo</span>
+        <span class="photo-upload-caption">Hotel entrance, lobby or room</span>
+      </span>
+      <input type="file" accept="image/*" data-photo-upload hidden>
+    </label>
+
+    <div class="photo-preview" hidden>
+      <img alt="Hotel photo">
+      <div class="photo-actions">
+        <span class="photo-chip">🏨 Base Camp</span>
+        <span class="photo-chip">Saved locally</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">💡 Hotel Tips</h3>
+      </div>
+    </div>
+
+    <ul>
+      <li>Take a photo of your room number.</li>
+      <li>Keep the room key with you whenever you leave.</li>
+      <li>Locate the nearest convenience store for snacks and drinks.</li>
+      <li>Charge all devices before heading out again.</li>
+    </ul>
+  </div>
+
+  <div class="memory-card card">
+    <div class="card-header">
+      <div>
+        <h3 class="card-title">📝 First Impression</h3>
+        <p class="card-subtitle">What was your first impression of the hotel?</p>
+      </div>
+    </div>
+
+    <textarea class="note-field"
+      placeholder="Room size, cleanliness, view, amenities..."
+      data-save></textarea>
+
+    <div class="rating">
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+      <button type="button">⭐</button>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-secondary" type="button" data-previous-step>
+      ← Shinjuku Arrival
+    </button>
+
+    <button class="btn" type="button" data-next-step>
+      Continue to Dinner →
+    </button>
+  </div>
+
+</section>
